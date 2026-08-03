@@ -22,6 +22,12 @@ java_library {
     srcs: [
         "core/src/main/**/*.java",
     ],
+    // OpenEUICC decodes activation-code QRs with com.google.zxing.*, and ships
+    // inside net.f104a.apex.euicc.
+    apex_available: [
+        "//apex_available:platform",
+        "net.f104a.apex.euicc",
+    ],
 }
 
 java_import {
